@@ -123,3 +123,27 @@ Created at runtime (all git-ignored):
 ## Credits
 
 [pymavlink](https://github.com/ArduPilot/pymavlink) · [sgp4](https://pypi.org/project/sgp4/) · orbital elements from [CelesTrak](https://celestrak.org) · aircraft data from [adsb.fi](https://adsb.fi), [adsb.lol](https://adsb.lol) and [adsbdb](https://www.adsbdb.com)
+
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-flight-test-lab/main/docs/banner.png" alt="ArduPilot Flight Test Lab"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab">ArduPilot Flight Test Lab</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/rc-plane-speedybee-wing405"><img src="https://raw.githubusercontent.com/Prateek-elec/rc-plane-speedybee-wing405/main/docs/banner.png" alt="Scratch-built ArduPilot plane"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/rc-plane-speedybee-wing405">Scratch-built ArduPilot plane</a></b></sub></td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### Found this useful?
+
+**Drop a ⭐ so more builders find it, and share it with someone who'd build one.**
+
+[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=ADS-B%20Sky%20Monitor%2C%20open%20source%20on%20GitHub&url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fadsb-sky-monitor)
+[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fadsb-sky-monitor)
+[![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+</div>
