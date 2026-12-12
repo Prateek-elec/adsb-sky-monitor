@@ -124,6 +124,32 @@ Created at runtime (all git-ignored):
 
 [pymavlink](https://github.com/ArduPilot/pymavlink) · [sgp4](https://pypi.org/project/sgp4/) · orbital elements from [CelesTrak](https://celestrak.org) · aircraft data from [adsb.fi](https://adsb.fi), [adsb.lol](https://adsb.lol) and [adsbdb](https://www.adsbdb.com)
 
+## Applications
+
+- Seeing manned aircraft near your drone flying site
+- Plane spotting with a local receiver or free online feeds
+- Satellite pass prediction for observation and radio
+- Demo of ADS-B and MAVLink integration
+
+## FAQ
+
+<details><summary><b>Do I need hardware?</b></summary>
+
+No. It can use the free adsb.fi and adsb.lol feeds; a Cube Orange+ ADS-B carrier adds your own local receiver.
+
+</details>
+
+<details><summary><b>What is ADS-B?</b></summary>
+
+Aircraft broadcast position, altitude and ID on 1090 MHz; receivers decode it into a live traffic picture.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ADS-B receiver software** · **aircraft tracker Windows** · **Cube Orange ADS-B** · **drone ADS-B alarm** · **flight radar python** · **SGP4 satellite pass**.
+
+
 ## More projects
 
 <table>
